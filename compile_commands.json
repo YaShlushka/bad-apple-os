@@ -1,0 +1,7 @@
+[
+{
+	"directory": "/home/paderinee/code/bad-apple-os",
+	"command": "g++ -std=c++20 kernel.c -o kernel.o -I/home/paderinee/code/bad-apple-os",
+	"file": "/home/paderinee/code/bad-apple-os/kernel/kernel.c"
+}
+]
